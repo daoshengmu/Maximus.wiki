@@ -3,7 +3,7 @@ This is my personal experiment and practice cross-platform rendering engine. The
 
 They are todo list:
 - [ ] Making OpenGL contexts be managed inside Maximus project.
-- [ ] Upgrading the current OpenGL 2.1 to OpenGL 4.x version.
+- [x] Upgrading the current OpenGL 2.1 to OpenGL 4.x version.
 - [ ] Load shader from files.
 - [ ] Making Maximus as a static lib to help examples to involve this engine easily.
 - [ ] Support Windows platform and using D3D 11 API.
